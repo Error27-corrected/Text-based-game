@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Embark on an Epic Text Adventure</title>
+    <meta name="description" content="A Python-powered text-based adventure game where your choices shape the story." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand" aria-label="Game title">Text Adventure</div>
+            <nav class="nav" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#how">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#play">Play</a>
+            </nav>
+            <button class="btn btn-ghost sound-toggle" id="soundToggle" aria-pressed="false" aria-label="Toggle background ambience">Sound: Off</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 id="hero-title">Embark on an Epic Text Adventure – Your Choices Shape the Story!</h1>
+                <p class="lead">Step Into a World Where Your Choices Matter</p>
+                <p class="sublead">A Python-powered text-based adventure game designed for endless possibilities.</p>
+                <div class="hero-ctas">
+                    <a class="btn btn-primary" href="#play" role="button">Play Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title">About the Game</h2>
+                <p>
+                    Experience a narrative-driven text adventure created using Python. Every decision you make unlocks new paths,
+                    challenges, and surprises. Immerse yourself in a story shaped entirely by you!
+                </p>
+                <div class="micro-anim" aria-hidden="true">
+                    <span class="sprite" data-anim="walk"></span>
+                    <span class="choices-blip">[ yes ] [ no ] [ maybe ]</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="section" aria-labelledby="how-title">
+            <div class="container">
+                <h2 id="how-title">How It Works</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <h3>Choose Your Path</h3>
+                        <p>Make decisions that impact the story’s outcome.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Interactive Storytelling</h3>
+                        <p>Engage with a narrative designed to keep you hooked.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Multiple Endings</h3>
+                        <p>Your choices lead to unique consequences and endings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="preview" class="section preview" aria-labelledby="preview-title">
+            <div class="container">
+                <h2 id="preview-title">Sample Choices You’ll Face</h2>
+                <div class="preview-box" role="region" aria-live="polite">
+                    <p class="mono story-line">You see a fork in the forest path. Do you go left or right?</p>
+                    <div class="choice-buttons">
+                        <button class="btn btn-choice" data-choice="left" aria-label="Choose Left">Left</button>
+                        <button class="btn btn-choice" data-choice="right" aria-label="Choose Right">Right</button>
+                    </div>
+                    <div class="choice-outcome mono" id="choiceOutcome" aria-atomic="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section" aria-labelledby="features-title">
+            <div class="container">
+                <h2 id="features-title">Game Features</h2>
+                <ul class="feature-list">
+                    <li>
+                        <span class="feature-title">Narrative-driven Gameplay</span>
+                        <span class="feature-desc">Every choice matters.</span>
+                    </li>
+                    <li>
+                        <span class="feature-title">Python Engine</span>
+                        <span class="feature-desc">Built with a custom Python engine for smooth storytelling.</span>
+                    </li>
+                    <li>
+                        <span class="feature-title">Multiple Decision Points</span>
+                        <span class="feature-desc">At least 3 major decision points with different outcomes.</span>
+                    </li>
+                    <li>
+                        <span class="feature-title">Immersive Experience</span>
+                        <span class="feature-desc">Easy to follow, interactive, and engaging.</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="play" class="section play" aria-labelledby="play-title">
+            <div class="container">
+                <h2 id="play-title">Ready to Start Your Adventure?</h2>
+                <p>Launch the game in your preferred environment.</p>
+                <a class="btn btn-secondary" href="#" id="launchGame">Launch the Game</a>
+                <p class="hint mono">Tip: This demo page showcases the web preview. The full adventure runs in Python.</p>
+                <div class="terminal-preview" aria-hidden="true">
+                    <div class="terminal-bar">
+                        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    </div>
+                    <div class="terminal-body mono">
+                        > embark
+                        <br/>Loading world...
+                        <br/>Ready.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#about">About</a>
+                <a href="#how">How It Works</a>
+                <a href="#features">Features</a>
+                <a href="#play">Contact</a>
+            </nav>
+            <div class="social">
+                <a href="#" aria-label="Twitter" title="Twitter">T</a>
+                <a href="#" aria-label="GitHub" title="GitHub">G</a>
+                <a href="#" aria-label="YouTube" title="YouTube">Y</a>
+            </div>
+            <small class="copyright">© 2025 Your Name – Text-Based Adventure Game Project</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
